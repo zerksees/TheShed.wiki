@@ -6,5 +6,17 @@ In this wiki I'll be walking through how to:
 
 cool... let's get into it!
 
-## step 1
 
+1. create a file called `last-pass-chg.ps1`
+2. enter the following code. this will prompt you for the username you want to query in the script. 
+```
+```
+
+3. now open your .bashrc or .bash_profile file and create an alias to the powershell script by adding this to bottom of the .bashrc or .bash_profile file:
+```
+alias last-pass-chg='path\to\powershellscript\last-pass-chg.ps1'
+```
+
+4. restart your terminal session
+5. run `last-pass-chg` from any directory in the terminal. 
+ 
